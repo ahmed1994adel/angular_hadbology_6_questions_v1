@@ -1,0 +1,38 @@
+
+<div class="container"
+style="
+background-image:  url(../assets/images/END_BG.png);
+background-repeat: no-repeat;
+width: 100%;
+height: 100%;
+zoom: 67%;
+aspect-ratio: auto 1920 / 1080;
+"
+> 
+<!-- width: 1920px; 
+height: 1080px;  -->
+
+<div class="centered" style="position: absolute;
+        top: 178px;
+        font-size: 149px;
+        color: #bf8905;
+        font-family: customFont;
+        left: 962px;
+        transform: translate(-50%, -50%);">
+            
+            %{{total}}
+
+</div>
+
+<img (click)="clickPlay()" src="assets/images/New_competition_back_button_V2.png" style="position: absolute;left: 167px;top: 507px;">
+<img (click)="clickExit()" src="assets/images/Out_competition_back_button_V2.png" style="position: absolute;left: 1436px;top: 507px;">
+
+<div class="image-upload">
+    <label for="file-input">
+        <img  src="assets/images/plus.png" style="position: absolute;left: 30px;top: 970px;height: 40px;width: 40px;">
+    </label>
+
+    <input id="file-input"  type="file"  (change)="onFileChange($event)"/>
+</div>
+
+</div>

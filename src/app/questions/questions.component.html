@@ -1,0 +1,504 @@
+
+<div class="container"
+    style="
+    background-image:  url(../assets/images/Q6.png);
+    background-repeat: no-repeat;
+    zoom: 75%;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto 1920 / 1080;
+    "
+> 
+
+<!-- width: 1365px;
+height: 768px; -->
+    <img src="assets/images/Logo_Ques.png" style="position: absolute;left: 502px;top: 157px;">
+    
+    <div class="container">
+        <img src="assets/images/Grading_screen.png" style="position: absolute;left: 605px;top: 328px;">
+
+        <div class="centered" style="position: absolute;
+        top: 437px;
+        font-size: 40px;
+        font-weight: bold;
+        color: white;
+        font-family: customFont;
+        left: 758px;
+        transform: translate(-50%, -50%);">
+            
+            {{display}}
+
+        </div>
+
+        <div class="centered" style="position: absolute;
+        top: 365px;
+        font-size: 78px;
+        font-weight: bold;
+        color: orange;
+        font-family: customFont;
+        left: 758px;
+        transform: translate(-50%, -50%);">
+            
+            {{total}}
+
+        </div>
+        <div class="centered" style="position: absolute;
+        top: 368px;
+        font-size: 35px;
+        color: orange;
+        font-family: customFont;
+        left: 904px;
+        transform: translate(-50%, -50%);">
+            
+            5
+
+        </div>
+        <div class="centered" style="position: absolute;
+        top: 370px;
+        font-size: 35px;
+        color: orange;
+        font-family: system-ui;
+        left: 631px;
+        transform: translate(-50%, -50%);">
+            
+            1
+
+        </div>
+
+    </div>
+
+    
+    <img src="assets/images/up_button_1.png" style="position: absolute;left: 600px;top: 298px;" (click)="addOne()">
+    <img src="assets/images/up_button_5.png" style="position: absolute;left: 872px;top: 298px;" (click)="addFive()">
+    <img src="assets/images/Down_button_5.png" style="position: absolute;left: 872px;top: 396px;" (click)="minusFive()">
+    <img src="assets/images/Down_button_1.png" style="position: absolute;left: 600px;top: 396px;" (click)="minusOne()">
+
+    <img src="assets/images/Back_button.png" style="position: absolute;left: 283px;top: 414px;" (click)="back()">
+    <img src="assets/images/Next_button.png" style="position: absolute;left: 1205px;top: 414px;" (click)="next()">
+
+    <div class="container">
+        <div class="container">
+            <img src="assets/images/levels_shap.png" style="position: absolute;left: 1285px;top: 638px;" >
+            <img *ngIf="index == 0" src="assets/images/levels_shap_Green.png" style="position: absolute;left: 1285px;top: 638px;" >
+
+
+            <div class="centered" style="position: absolute;
+            top: 663px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1456px;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            width: 315px;
+            height: 56px;
+            ">
+                السؤال الاول
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/levels_shap.png" style="position: absolute;left: 1285px;top: 570px;" >
+            <img *ngIf="index == 1" src="assets/images/levels_shap_Green.png" style="position: absolute;left: 1285px;top: 570px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 591px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1454px;
+            text-align: center;
+            width: 315px;
+            height: 56px;
+            transform: translate(-50%, -50%);">
+                السؤال الثاني
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/levels_shap.png" style="position: absolute;left: 1285px;top: 501px;" >
+            <img *ngIf="index == 2" src="assets/images/levels_shap_Green.png" style="position: absolute;left: 1285px;top: 501px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 523px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1452px;
+            text-align: center;
+            width: 315px;
+            height: 56px;
+            transform: translate(-50%, -50%);">
+                السؤال الثالث
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/levels_shap.png" style="position: absolute;left: 1285px;top: 432px;" >
+            <img *ngIf="index == 3" src="assets/images/levels_shap_Green.png" style="position: absolute;left: 1285px;top: 432px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 452px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1457px;
+            text-align: center;
+            width: 315px;
+            height: 56px;
+            transform: translate(-50%, -50%);">
+                السؤال الرابع
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/levels_shap.png" style="position: absolute;left: 1285px;top: 363px;" >
+            <img *ngIf="index == 4" src="assets/images/levels_shap_Green.png" style="position: absolute;left: 1285px;top: 363px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 383px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1439px;
+            text-align: center;
+            width: 315px;
+            height: 56px;
+            transform: translate(-50%, -50%);">
+                السؤال الخامس
+    
+            </div>
+        </div>
+
+        <div class="container">
+            <img src="assets/images/levels_shap.png" style="position: absolute;left: 1285px;top: 295px;" >
+            <img *ngIf="index == 5" src="assets/images/levels_shap_Green.png" style="position: absolute;left: 1285px;top: 295px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 316px;
+            font-size: 33px;
+            color: white;
+            font-family: customFont;
+            left: 1437px;
+            text-align: center;
+            width: 315px;
+            height: 56px;
+            transform: translate(-50%, -50%);">
+                السؤال السادس
+    
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <div class="container">
+
+        <div class="container">
+            <img *ngIf="phone" src="assets/images/Call_buttonX.png" style="position: absolute;left: 845px;top: 763px;" >
+            <img (click)="viewImage('assets/images/habdology_call.png')"  *ngIf="!phone" src="assets/images/Call_button.png" style="position: absolute;left: 845px;top: 763px;">
+        </div>
+        
+        <div (click)="closeImage()" id="myModal" class="modal">
+            <img class="modal-content" id="img01" style="margin-top: 100px;">
+        </div>
+        
+
+        <div class="container">
+            <img (click)="removeOneAnswer(index)" *ngIf="!removeOne" src="assets/images/Delete_answer_button.png" style="position: absolute;left: 727px;top: 763px;">
+            <img *ngIf="removeOne" src="assets/images/Delete_answer_buttonX.png" style="position: absolute;left: 727px;top: 763px;" >
+        </div>
+
+        <div class="container">
+            <img (click)="removeTwoAnswer(index)" *ngIf="!removeTwo" src="assets/images/Delete_two_answers_button.png" style="position: absolute;left: 602px;top: 763px;" >
+            <img *ngIf="removeTwo" src="assets/images/Delete_two_answers_buttonX.png" style="position: absolute;left: 602px;top: 763px;" >
+        </div>
+   
+    </div>
+
+    <div class="container">
+
+        <div class="container">
+            <img src="assets/images/Question_shape.png" style="position: absolute;left: 385px;top: 474px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 513px;
+            font-size: 27px;
+            color: white;
+            font-family: customFont;
+            left: 784px;
+            text-align: center;
+            font-weight: bold;
+            width: 685px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+            
+            <span *ngIf="index != -1">
+                {{lists[index].question}}
+
+            </span>
+
+
+
+            </div>
+        </div>
+
+
+        <div class="container" *ngIf="!firstCkeck" (click)="checkClick(index,'answer1')">
+            <img src="assets/images/Chose_1_Orange.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer1'" src="assets/images/Chose_1_Red.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer1'" src="assets/images/Chose_1_Green.png" style="position: absolute;left: 335px;top: 574px;" >
+    
+
+            
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 562px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer1}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="firstCkeck" (click)="checkAnswer(index,'answer1')">
+            <img src="assets/images/Chose_1_Gray.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer1'" src="assets/images/Chose_1_Red.png" style="position: absolute;left: 335px;top: 574px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer1'" src="assets/images/Chose_1_Green.png" style="position: absolute;left: 335px;top: 574px;" >
+    
+
+            
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 562px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer1}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+
+        <div class="container" *ngIf="!seconedCkeck" (click)="checkClick(index,'answer2')">
+            <img src="assets/images/Chose_4_Orange.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer2'" src="assets/images/Chose_4_Red.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer2'" src="assets/images/Chose_4_Green.png" style="position: absolute;left: 774px;top: 659px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer2}}
+
+            </span>
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="seconedCkeck"  (click)="checkAnswer(index,'answer2')">
+            <img src="assets/images/Chose_4_Gray.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer2'" src="assets/images/Chose_4_Red.png" style="position: absolute;left: 774px;top: 659px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer2'" src="assets/images/Chose_4_Green.png" style="position: absolute;left: 774px;top: 659px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer2}}
+
+            </span>
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="!thirdCkeck" (click)="checkClick(index,'answer3')">
+            <img src="assets/images/Chose_3_Orange.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer3'" src="assets/images/Chose_3_Red.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer3'" src="assets/images/Chose_3_Green.png" style="position: absolute;left: 774px;top: 573px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer3}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="thirdCkeck" (click)="checkAnswer(index,'answer3')">
+            <img src="assets/images/Chose_3_Gray.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer3'" src="assets/images/Chose_3_Red.png" style="position: absolute;left: 774px;top: 573px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer3'" src="assets/images/Chose_3_Green.png" style="position: absolute;left: 774px;top: 573px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 620px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 992px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);">
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer3}}
+
+            </span>
+
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="!fourthCkeck"  (click)="checkClick(index,'answer4')">
+            <img src="assets/images/Chose_2_Orange.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer4'" src="assets/images/Chose_2_Red.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer4'" src="assets/images/Chose_2_Green.png" style="position: absolute;left: 335px;top: 656px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 549px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);"
+            
+            >
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer4}}
+
+            </span>
+
+            </div>
+        </div>
+
+        <div class="container" *ngIf="fourthCkeck" (click)="checkAnswer(index,'answer4')">
+            <img src="assets/images/Chose_2_Gray.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].wrong == 'answer4'" src="assets/images/Chose_2_Red.png" style="position: absolute;left: 335px;top: 656px;" >
+            <img *ngIf="index != -1 && lists[index].right == 'yes' && lists[index].correct == 'answer4'" src="assets/images/Chose_2_Green.png" style="position: absolute;left: 335px;top: 656px;" >
+
+            <div class="centered" style="position: absolute;
+            top: 700px;
+            font-size: 23px;
+            font-weight: bold;
+            color: white;
+            font-family: customFont;
+            left: 549px;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 311px;
+            height: 67px;
+            direction: rtl;
+            transform: translate(-50%, -50%);"
+            
+            >
+
+            <span *ngIf="index != -1">
+                {{lists[index].answer4}}
+
+            </span>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+</div>

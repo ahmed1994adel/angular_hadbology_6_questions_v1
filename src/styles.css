@@ -1,0 +1,24 @@
+/* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family: customFont;
+    src: url('/assets/DINNextLTArabic-Regular-2.ttf');
+}
+
+@font-face {
+    font-family: customFont2;
+    src: url('/assets/HacenCasablancaLight.ttf');
+}
+
+div {cursor: grabbing;}
+
+.image-upload > input
+{
+    display: none;
+}
+
+.image-upload img
+{
+    width: 100%;
+    cursor: pointer;
+}
+
